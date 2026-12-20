@@ -1,0 +1,4 @@
+interface:
+  display_name: "knowledge-map"
+  short_description: "生成可搜索、可探索、可记录学习进度的交互知识地图与逐章知识框架"
+  default_prompt: "请用 $knowledge-map 生成交互知识地图、前置知识、逐章重点、自测题和可保存进度的离线学习网页。"
