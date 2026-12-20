@@ -1,4 +1,4 @@
-........................................................................# 🗺️ Knowledge Map
+🗺️ Knowledge Map
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-4.1-blue" alt="Version">
